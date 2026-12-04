@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AetherShell</string>
+    <string name="nav_terminal">Console</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_theme">Glass</string>
+    <string name="terminal_placeholder">Enter command (node -v, npm -v, ls, curl, publicip)…</string>
+    <string name="root_granted">ROOT</string>
+    <string name="root_unprivileged">SHELL</string>
+    <string name="mount_folder">Mount Android Folder</string>
+    <string name="pick_file">Open File</string>
+    <string name="refresh">Refresh</string>
+    <string name="run_code">Run</string>
+    <string name="save_file">Save</string>
+</resources>

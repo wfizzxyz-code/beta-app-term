@@ -1,0 +1,6 @@
+{
+  "name": "AetherShell",
+  "description": "Liquid-glass mobile terminal shell with multi-runtime execution, root detection, SAF file explorer, package manager, and live network/VPS inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
